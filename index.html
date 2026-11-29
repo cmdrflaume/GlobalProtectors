@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Global Protectors — CMDR Flaume</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrap">
+  <div class="title-bg"></div>
+  <canvas id="game"></canvas>
+  <div class="ui">
+    <div class="bar">
+      <div>SCORE <span id="score">0</span></div>
+      <div>HI <span id="hi">0</span></div>
+    </div>
+    <div style="font-size:12px;text-align:right;">STAGE <span id="stage">1</span> · <span id="wave">WAVE 1</span></div>
+  </div>
+
+  <div id="bottomHud">
+    <div class="lives"><span>LEBEN</span><div id="lifeicons"></div></div>
+  </div>
+
+  <div id="title" class="overlay" style="display:flex;">
+    <h1>THE GLOBAL PROTECTORS</h1>
+    <p style="font-size:23px;">Präsentiert von <span class="hero-cmf">CMDR Flaume</span></p>
+    <p style="font-size:19px;">Helden: <span class="hero-cmf">CMDR Flaume</span> · <span class="hero-chris">ChrisRichi</span> · <span class="hero-soli">Solitudinarian</span></p>
+    <p style="font-size:16px;margin-top:10px;">Kämpfe gegen die Schergen von AELON</p>
+    <button class="btn" id="btnStart">START</button>
+    <div class="controls">
+      <div><span class="key">← → / A D</span>Bewegen</div>
+      <div><span class="key">LEERTASTE</span>Feuer</div>
+      <div><span class="key">P</span>Pause</div>
+      <div><span class="key">ENTER</span>Start · Countdown/Video überspringen</div>
+    </div>
+  </div>
+
+  <div id="msg" class="overlay">
+    <h1 id="msgTitle">WAVE CLEAR</h1>
+    <p id="msgText">Bereit für die nächste Welle?</p>
+    <div id="msgTimer">3</div>
+  </div>
+
+  <div id="go" class="overlay">
+    <h1 style="color:#f00;text-shadow:0 0 15px #f00,4px 4px 0 #000,-4px 4px 0 #000,4px -4px 0 #000,-4px -4px 0 #000,0 4px 0 #000,0 -4px 0 #000,4px 0 0 #000,-4px 0 0 #000;">GAME OVER</h1>
+    <p id="goScore">Score: 0</p>
+    <div class="hiscores" id="goHi"></div>
+    <button class="btn" id="btnGo">ZUM TITEL</button>
+  </div>
+
+  <div id="vidwrap">
+    <button id="skipvid">ÜBERSPRINGEN (ENTER)</button>
+    <video id="vid" src="assets/video/GlobalProtectorsVidPreBoss.mp4" preload="auto"></video>
+  </div>
+
+  <div id="pauseOverlay">
+    <h1>PAUSE</h1>
+    <p>P, LEERTASTE oder ENTER zum Fortsetzen</p>
+  </div>
+</div>
+<script src="js/game.js"></script>
+</body>
+</html>
